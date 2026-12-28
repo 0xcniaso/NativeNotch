@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>Native Notch</string>
+    <key>CFBundleExecutable</key>
+    <string>NativeNotch</string>
+    <key>CFBundleIdentifier</key>
+    <string>dev.notch.NowPlaying</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleIconFile</key>
+    <string>NativeNotch</string>
+    <key>CFBundleIconName</key>
+    <string>NativeNotch</string>
+    <key>CFBundleName</key>
+    <string>Native Notch</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>4</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Native Notch uses the player’s audio to animate the bars beside the notch. It never saves or shares the audio.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Native Notch controls playback in Music and Spotify. It checks the active tab’s title in Safari and Chrome to hide duplicate controls.</string>
+</dict>
+</plist>
